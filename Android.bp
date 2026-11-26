@@ -8,6 +8,7 @@ soong_namespace {
         "hardware/xiaomi",
         "vendor/qcom/opensource/commonsys/display",
         "vendor/xiaomi/sm6150-common",
+        "vendor/qcom/opensource/display",
     ],
 }
 
